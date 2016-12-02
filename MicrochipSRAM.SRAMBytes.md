@@ -11,7 +11,7 @@ During class instantiation the actual size of the memory is determined by exploi
 
 ###Example
 
-`uint16_t availableMemory = SRAM.SRAMBytes;
-Serial.print("Available memory is ");
-Serial.print(availableMemory/1024);
-Serial.println(" Kb.");`
+    uint16_t availableMemory = SRAM.SRAMBytes;
+    Serial.print("Available memory is ");
+    Serial.print(availableMemory/1024);
+    Serial.println(" Kb.");`
