@@ -8,3 +8,10 @@ During class instantiation the actual size of the memory is determined by exploi
 * 23x1024 (1024kbit) 131072 Bytes
 * 23LCV512 (512kbit) 65536 Bytes
 * 23LCV1024 (1024kbit)  131072 Bytes
+
+###Example
+
+`uint16_t availableMemory = SRAM.SRAMBytes;
+Serial.print("Available memory is ");
+Serial.print(availableMemory/1024);
+Serial.println(" Kb.");`
