@@ -11,7 +11,9 @@ During class instantiation the actual size of the memory is determined by exploi
 
 ###Example
 
-    uint16_t availableMemory = SRAM.SRAMBytes;
+    const uint8_t CS_PIN = 8;   // define the CS/SS Pin used for SPI and attached to the Microchip memory
+    MicrochipSRAM sram(CS_PIN); // Instantiate the class
+    uint16_t availableMemory = sram.SRAMBytes;
     Serial.print("Available memory is ");
     Serial.print(availableMemory/1024);
     Serial.println(" Kb.");`
