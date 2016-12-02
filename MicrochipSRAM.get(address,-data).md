@@ -2,5 +2,5 @@ This _get_ function retrieves data from the _address_ specified into the variabl
 
 ###Example
 
-   char myText[32];
-   SRAM.get(128,myText); /* Read 32 characters from memory address 128
+    char myText[32];
+    SRAM.get(128,myText); /* Read 32 characters from memory address 128
