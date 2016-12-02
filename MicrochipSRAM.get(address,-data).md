@@ -5,4 +5,4 @@ This _get_ function retrieves data from the _address_ specified into the variabl
     const uint8_t CS_PIN = 8;   // define the CS/SS Pin used for SPI and attached to the Microchip memory
     MicrochipSRAM sram(CS_PIN); // Instantiate the class
     char myText[32];            // Text string to read from memory
-    SRAM.get(128,myText);       // Read 32 characters from memory address 128
+    sram.get(128,myText);       // Read 32 characters from memory address 128
