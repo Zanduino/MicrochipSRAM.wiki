@@ -12,5 +12,5 @@ This class assumes that the system uses the default Arduino hardware MISO, MOSI 
 
 ### Example:
 
-`const uint8_t CS_PIN = 8;
-MicrochipSRAM sram(CS_PIN);`
+    const uint8_t CS_PIN = 8;
+    MicrochipSRAM sram(CS_PIN);
