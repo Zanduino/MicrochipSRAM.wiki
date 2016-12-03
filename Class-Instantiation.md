@@ -10,6 +10,8 @@ The first 3 lines are common to all SPI devices that may be attached, and each S
 
 This class assumes that the system uses the default Arduino hardware MISO, MOSI and SCK pins and it uses the [Arduino SPI Library](https://www.arduino.cc/en/Reference/SPI). The SPI settings can be changed after class instantiation should that be necessary.
 
+***
+
 ### Example:
 
     const uint8_t CS_PIN = 8;
