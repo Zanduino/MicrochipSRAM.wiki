@@ -26,5 +26,3 @@ The following Microchip **SRAM** and **SNVRAM** chips can be accessed using this
     <td>1024 kbit</td>
   </tr>
 </table>
-
-![Zanshin Logo](https://www.sv-zanshin.com/images/gif/zanshincalligraphy.gif)
