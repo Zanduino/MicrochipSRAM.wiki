@@ -6,23 +6,28 @@ The following Microchip **SRAM** and **SNVRAM** chips can be accessed using this
 
 <table>
   <tr>
-    <td>Memory Type</td>
-    <td>Storage Bits</td>
+    <td><b>Memory Type</b></td>
+    <td><b>Storage Bits</b></td>
+    <td><b>Datasheets</b></td>
   </tr>
   <tr>
     <td>23x640</td>
     <td>64 kbit</td>
+    <td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/22126D.pdf">23x640 Datasheet</a></td>
   </tr>
   <tr>
     <td>23x256</td>
     <td>256 kbit</td>
+    <td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/22100E.pdf">23x256 Datasheet</a></td>
   </tr>
   <tr>
     <td>23x512<br>23LCV512</td>
     <td>512 kbit</td>
+    <td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/20005155B.pdf">23x512 Datasheet<br><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/25157A.pdf">23LCV512 Datasheet</a></td>
   </tr>
   <tr>
     <td>23x1024<br>23LCV1024</td>
     <td>1024 kbit</td>
+    <td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/25142A.pdf">23x1024 Datasheet</a><br><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/25156A.pdf">23LCV1024 Datasheet</a></td>
   </tr>
 </table>
