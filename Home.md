@@ -31,3 +31,5 @@ The following Microchip **SRAM** and **SNVRAM** chips can be accessed using this
     <td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/25142A.pdf">23x1024 Datasheet</a><br><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/25156A.pdf">23LCV1024 Datasheet</a></td>
   </tr>
 </table>
+
+![Zanshin Logo](https://www.sv-zanshin.com/r/images/site/gif/zanshinkanjitiny.gif) <img src="https://www.sv-zanshin.com/r/images/site/gif/zanshintext.gif" width="75"/>
