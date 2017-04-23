@@ -6,7 +6,7 @@
 [get()](https://github.com/SV-Zanshin/MicrochipSRAM/wiki/get())  
 [put()](https://github.com/SV-Zanshin/MicrochipSRAM/wiki/put())  
 [clearMemory()](https://github.com/SV-Zanshin/MicrochipSRAM/wiki/clearMemory())  
-[fillMemory()] (https://github.com/SV-Zanshin/MicrochipSRAM/wiki/fillMemory())  
+[fillMemory()](https://github.com/SV-Zanshin/MicrochipSRAM/wiki/fillMemory())  
 ## Public Variables
 [SRAMBytes](https://github.com/SV-Zanshin/MicrochipSRAM/wiki/SRAMBytes)  
 ## Example Program
