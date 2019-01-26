@@ -1,3 +1,4 @@
+# MicrochipSRAM library [![Build Status](https://travis-ci.org/SV-Zanshin/MicrochipSRAM.svg?branch=master)](https://travis-ci.org/SV-Zanshin/MicrochipSRAM) [![DOI](https://www.zenodo.org/badge/74214598.svg)](https://www.zenodo.org/badge/latestdoi/74214598)
 <img src="https://github.com/SV-Zanshin/MicrochipSRAM/blob/master/Images/Microchip23LCV1024.jpg" width="175" align="right"/> [Microchip](http://www.microchip.com/design-centers/memory/serial-sram-serial-nvsram/overview) offers a number of volatile and nonvolatile memory chips that use the SPI protocol. One thing that differentiates these chips from others on the market is that they have an unlimited number of write cycles, so the programmer doesn't have to worry about load leveling and writing only pages/blocks at a time to avoid memory degradation. The memory is also fast enough so that no delays need be introduced when using SPI.
 
 This _Arduino_ library offers a number of methods that allow easy reading and writing to/from the memory as well as a method for detecting exactly which one of the supported memory chips is installed.
@@ -31,5 +32,3 @@ The following Microchip **SRAM** and **SNVRAM** chips can be accessed using this
     <td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/25142A.pdf">23x1024 Datasheet</a><br><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/25156A.pdf">23LCV1024 Datasheet</a></td>
   </tr>
 </table>
-
-# MicrochipSRAM library [![Build Status](https://travis-ci.org/SV-Zanshin/MicrochipSRAM.svg?branch=master)](https://travis-ci.org/SV-Zanshin/MicrochipSRAM) [![DOI](https://www.zenodo.org/badge/74214598.svg)](https://www.zenodo.org/badge/latestdoi/74214598)
