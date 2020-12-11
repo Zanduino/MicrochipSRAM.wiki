@@ -4,7 +4,7 @@ The _put_ function writes the data in variable _data_ starting at _address_. The
 
 ***
 
-###Example
+### Example
 
     const uint8_t CS_PIN = 8;        // define the CS/SS Pin used for SPI
     MicrochipSRAM sram(CS_PIN);      // Instantiate the class
