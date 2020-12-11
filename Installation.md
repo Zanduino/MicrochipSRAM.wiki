@@ -1,6 +1,6 @@
 # Library Installation
 
-This is a standard Arduino IDE library, which will also work with the standard Atmel Studio software. Then [Download](https://github.com/SV-Zanshin/MicrochipSRAM/archive/master.zip) to a local directory. As of Version 1.6.2 of the Arduino IDE you can install the library directly from the compressed file from Sketch > Include Library > Add .ZIP Library; or unzip the file and place the directory "_MicrochipSRAM-master_" into the Arduino libraries directory, which on windows will default to "_My Documents\Arduino\libraries_". Once this has been done, close down and restart the IDE to make the contents visible.
+This is a standard Arduino IDE library, which will also work with the standard Atmel Studio software. Then [Download](https://github.com/Zanduino/MicrochipSRAM/archive/master.zip) to a local directory. As of Version 1.6.2 of the Arduino IDE you can install the library directly from the compressed file from Sketch > Include Library > Add .ZIP Library; or unzip the file and place the directory "_MicrochipSRAM-master_" into the Arduino libraries directory, which on windows will default to "_My Documents\Arduino\libraries_". Once this has been done, close down and restart the IDE to make the contents visible.
 
 Once the hardware is set up, you can load, compile and execute the sample job "_MicrochipSRAM-master\Examples\sram-read-write-test\sram-read-write-test.ide_"
 
